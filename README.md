@@ -1,11 +1,28 @@
-# PF3 Studio
+<p align="center"><img src="assets/icon.png" width="96" alt=""></p>
 
-![icon](assets/icon.png)
+<h1 align="center">PF3 Studio</h1>
+
+<p align="center"><b>Keep your Microboards PF-3 disc printer working on Windows 10 and 11, with no driver.</b></p>
+
+<p align="center"><img src="docs/design.webp" width="100%" alt="The label designer with a gradient mixtape disc, layers, templates and curved text"></p>
 
 **[Download the latest release](https://github.com/RamenNuudlss/PF3-Studio/releases/latest)** - unzip and run `PF3 Studio.exe` (portable, no install, no driver).
 
 Driverless replacement software for the **Microboards PF-3 Print Factory** disc printer on Windows 10/11.
 It replaces the Microboards printer driver, the Microboards Toolbox, the Print Queue Utility and SureThing.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/print.webp" alt="The Print page with batch printing, quality settings and a preview of the disc"></td>
+<td width="50%"><img src="docs/printer.webp" alt="The Printer page with ink levels, cleaning, calibration and test prints"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Print</b>: batches from a CSV, quality, color and alignment</sub></td>
+<td align="center"><sub><b>Printer</b>: ink levels, cleaning and calibration</sub></td>
+</tr>
+</table>
+
+<sub>Screenshots use a simulated printer.</sub>
 
 ## How it works
 The PF-3 is an HP Specialty Printing Systems "SI500" engine (USB `03F0:6104`, DeskJet 5650 class).
